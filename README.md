@@ -5,7 +5,7 @@
 
 ---
 
-![Uploading image.png…]()
+
 
 ## 🚀 Quick Start (2 terminals)
 
